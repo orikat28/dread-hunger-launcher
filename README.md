@@ -6,8 +6,8 @@
 
 Free launcher for **Dread Hunger**: play with friends in 2026, in English and Russian.
 
-- **Play with friends** — create a server in two clicks and send one invite link.
-- **Join by link or from the lobby list** — the launcher starts the game and connects you.
+- **Play with friends** — create a server in two clicks, make a lobby in the game, and your friends join it from the lobby list.
+- **Find a lobby** — the launcher shows open lobbies and starts the game in the right version; you join the lobby in the game.
 - **Quick join window (key O)** — in the game press O, paste the server IP with one button and connect.
 - **Voice chat fix** and a game check before launch.
 - **Skins and mods** installed with one button. Your own skins and mods are left alone.
@@ -42,8 +42,8 @@ Guides: [dreadhunger.fun](https://dreadhunger.fun/en/) · Privacy: [privacy](htt
 
 Бесплатный лаунчер для **Dread Hunger**: играть с друзьями в 2026 году.
 
-- **Игра с друзьями** — сервер создаётся в два клика, друзьям отправляешь одну ссылку.
-- **Вход по ссылке или из списка лобби** — лаунчер сам запустит игру и подключит.
+- **Игра с друзьями** — сервер создаётся в два клика, потом делаешь лобби в игре, и друзья заходят в него через список лобби.
+- **Поиск лобби** — лаунчер покажет открытые лобби и запустит игру нужной версии, а в лобби заходишь уже в игре.
 - **Быстрый вход по O** — в игре жмёшь O, вставляешь IP сервера одной кнопкой и заходишь.
 - **Починка голоса** и проверка игры перед запуском.
 - **Скины и моды** одной кнопкой. Твои собственные скины и моды он не трогает.
